@@ -1,7 +1,7 @@
 ╔══════════════════════════════════════════════════════════════════════╗
 ║          VulnScanner Pro v2.0 — Web Vulnerability Scanner           ║
 ║   Student : MYCHARLA MADHAVKUMAR | Roll: 324227760022               ║
-║   College : GITAM University | MCA Department | 2025-26             ║
+║   College : ANDHRA University | MCA Department | 2024-26             ║
 ╚══════════════════════════════════════════════════════════════════════╝
 
 TECH STACK
