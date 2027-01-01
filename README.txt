@@ -1,8 +1,18 @@
 ╔══════════════════════════════════════════════════════════════════════╗
 ║          VulnScanner Pro v2.0 — Web Vulnerability Scanner           ║
-║   Student : MYCHARLA MADHAVKUMAR | Roll: 324227760022               ║
+║          Madhav Kumar Mycharla                                       ║
 ║   College : ANDHRA University | MCA Department | 2024-26             ║
 ╚══════════════════════════════════════════════════════════════════════╝
+
+PROJECT OVERVIEW
+
+VulnScanner Pro groups web security findings by risk so a reviewer can
+decide which results need attention first. The dashboard presents the
+findings and recommendations. A reviewer should verify each result before
+assigning remediation work.
+
+Use only on systems you own or have explicit authorization to assess.
+Keep reports and target details private.
 
 TECH STACK
 ──────────
