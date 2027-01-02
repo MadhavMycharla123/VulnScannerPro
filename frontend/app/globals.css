@@ -135,3 +135,47 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Keep presentation separate from data and assessment logic. */
+:root, .dark {
+  color-scheme: dark;
+  --background: #081221;
+  --foreground: #f1f6fc;
+  --card: #101f32;
+  --card-foreground: #f1f6fc;
+  --muted: #192b41;
+  --muted-foreground: #bacce0;
+  --border: #304660;
+  --input: #56708c;
+  --ring: #67e8f9;
+  --primary: #5eead4;
+  --primary-foreground: #072421;
+}
+@layer base {
+  body { background-image: radial-gradient(ellipse at 90% 0%, #0c444b66, transparent 42rem); min-height: 100dvh; }
+  :where(h1,h2,h3) { letter-spacing: -.025em; text-wrap: balance; }
+  :where(table, time, code) { font-variant-numeric: tabular-nums; }
+  :where(td,dd,p) { overflow-wrap: anywhere; }
+  :where(th) { letter-spacing: .025em; }
+  :where(tbody tr):focus-within { background-color: #15444d; }
+  ::selection { background: #99f6e4; color: #042f2e; }
+}
+:where(a,button,input,textarea,select,[tabindex]):focus-visible {
+  outline: 3px solid var(--ring) !important;
+  outline-offset: 3px;
+}
+@media (pointer: coarse) {
+  :where(input:not([type=checkbox]):not([type=radio]),textarea,select) { font-size: max(1rem,16px); }
+  button:not([role=switch]):not([role=checkbox]) { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  :root, .dark { color-scheme: light; }
+  body, body * { color: #111827 !important; background: transparent !important; box-shadow: none !important; text-shadow: none !important; }
+  nav, button, [role=toolbar] { display: none !important; }
+  h1,h2,h3 { break-after: avoid; }
+  tr, figure { break-inside: avoid; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+}
